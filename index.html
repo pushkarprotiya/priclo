@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pricklo - Plants & Nurseries</title>
+
+
+  <!-- Main CSS Styling -->
+   <link rel="stylesheet" href="style.css">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet"/>
+
+
+</head>
+<body>
+
+  <!-- =====================
+       NAVBAR
+  ===================== -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+
+      <!-- Logo -->
+      <a class="navbar-brand" href="#">
+        <img src="assets/logo/brand-logo.png" alt="Pricklo Logo"/>
+      </a>
+
+      <!-- Mobile toggle -->
+      <button class="navbar-toggler border-0 shadow-none" type="button"
+              data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav links -->
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto ms-3">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Nurseries</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+
+        <!-- Icons -->
+        <div class="navbar-icons d-flex align-items-center mt-2 mt-lg-0">
+          <a href="#"><i class="bi bi-search"></i></a>
+          <a href="#"><i class="bi bi-person"></i></a>
+          <a href="#"><i class="bi bi-cart"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+
+  <!-- =====================
+       HERO SECTION
+  ===================== -->
+  <section class="hero-section">
+
+    <!-- Single banner wrap — video fills it, everything else is overlaid -->
+    <div class="hero-banner-wrap">
+
+      <!-- Background video -->
+      <video autoplay muted loop playsinline>
+        <source src="assets/banner/banner-priclo.mp4" type="video/mp4"/>
+      </video>
+
+      <!-- Search bars — overlaid at top of banner -->
+      <div class="hero-search-row">
+        <div class="location-wrap">
+          <input type="text" class="search-pill" placeholder="Location"/>
+          <i class="bi bi-geo-alt"></i>
+        </div>
+        <div class="search-wrap">
+          <input type="text" class="search-pill" placeholder="Search for plants and nurseries"/>
+          <i class="bi bi-search"></i>
+        </div>
+      </div>
+
+      <!-- Big pricklo title — center of banner -->
+      <!-- <div class="hero-title-overlay">pricklo</div> -->
+
+      <!-- Shop button — bottom of banner -->
+      <a href="#" class="btn-shop">Shop</a>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================
+       EXPLORE NURSERIES
+  ===================== -->
+  <section class="nurseries-section">
+    <div class="container">
+
+      <h2 class="section-title">Explore Nurseries</h2>
+
+      <div class="row g-4">
+
+        <!-- Card 1 -->
+        <div class="col-10 col-sm-6 col-lg-4">
+          <div class="nursery-card">
+            <div class="nursery-card-img-placeholder">
+              <i class="bi bi-image"></i>
+            </div>
+            <div class="nursery-card-body">
+              <div class="nursery-card-title">Tagore Garden</div>
+              <p class="nursery-card-desc">
+                "We bring plants closer to people by connecting trusted nurseries to one platform—making it easy to discover, buy, and grow beautiful plants with quality and care."
+              </p>
+              <a href="#" class="btn-details">See More Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-10 col-sm-6 col-lg-4">
+          <div class="nursery-card">
+            <div class="nursery-card-img-placeholder">
+              <i class="bi bi-image"></i>
+            </div>
+            <div class="nursery-card-body">
+              <div class="nursery-card-title">Shubash Nagar</div>
+              <p class="nursery-card-desc">
+                "We bring plants closer to people by connecting trusted nurseries to one platform—making it easy to discover, buy, and grow beautiful plants with quality and care."
+              </p>
+              <a href="#" class="btn-details">See More Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-10 col-sm-6 col-lg-4">
+          <div class="nursery-card">
+            <div class="nursery-card-img-placeholder">
+              <i class="bi bi-image"></i>
+            </div>
+            <div class="nursery-card-body">
+              <div class="nursery-card-title">Green Valley</div>
+              <p class="nursery-card-desc">
+                "We bring plants closer to people by connecting trusted nurseries to one platform—making it easy to discover, buy, and grow beautiful plants with quality and care."
+              </p>
+              <a href="#" class="btn-details">See More Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-10 col-sm-6 col-lg-4">
+          <div class="nursery-card">
+            <div class="nursery-card-img-placeholder">
+              <i class="bi bi-image"></i>
+            </div>
+            <div class="nursery-card-body">
+              <div class="nursery-card-title">Lotus Nursery</div>
+              <p class="nursery-card-desc">
+                "We bring plants closer to people by connecting trusted nurseries to one platform—making it easy to discover, buy, and grow beautiful plants with quality and care."
+              </p>
+              <a href="#" class="btn-details">See More Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-10 col-sm-6 col-lg-4">
+          <div class="nursery-card">
+            <div class="nursery-card-img-placeholder">
+              <i class="bi bi-image"></i>
+            </div>
+            <div class="nursery-card-body">
+              <div class="nursery-card-title">Sunflower Garden</div>
+              <p class="nursery-card-desc">
+                "We bring plants closer to people by connecting trusted nurseries to one platform—making it easy to discover, buy, and grow beautiful plants with quality and care."
+              </p>
+              <a href="#" class="btn-details">See More Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-10 col-sm-6 col-lg-4">
+          <div class="nursery-card">
+            <div class="nursery-card-img-placeholder">
+              <i class="bi bi-image"></i>
+            </div>
+            <div class="nursery-card-body">
+              <div class="nursery-card-title">Botanical Hub</div>
+              <p class="nursery-card-desc">
+                "We bring plants closer to people by connecting trusted nurseries to one platform—making it easy to discover, buy, and grow beautiful plants with quality and care."
+              </p>
+              <a href="#" class="btn-details">See More Details</a>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end row -->
+
+      <!-- View all button -->
+      <div class="text-center mt-5">
+        <a href="#" class="btn-details d-inline-block px-4" style="width:auto;">View All Nurseries</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================
+       FEATURED PLANTS
+  ===================== -->
+  <section class="plants-section">
+    <div class="container">
+
+      <h2 class="section-title">Featured Plants</h2>
+
+      <div class="row g-4">
+
+        <!-- Plant 1 -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="plant-card">
+            <div class="plant-card-img-wrap">🌵</div>
+            <button class="plant-add-btn"><i class="bi bi-plus"></i></button>
+            <div class="plant-card-body">
+              <div class="plant-card-name">Barrel Cactus</div>
+              <div class="plant-card-price">₹ 249</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plant 2 -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="plant-card">
+            <div class="plant-card-img-wrap">🌿</div>
+            <button class="plant-add-btn"><i class="bi bi-plus"></i></button>
+            <div class="plant-card-body">
+              <div class="plant-card-name">Snake Plant</div>
+              <div class="plant-card-price">₹ 349</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plant 3 -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="plant-card">
+            <div class="plant-card-img-wrap">🪴</div>
+            <button class="plant-add-btn"><i class="bi bi-plus"></i></button>
+            <div class="plant-card-body">
+              <div class="plant-card-name">Money Plant</div>
+              <div class="plant-card-price">₹ 199</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plant 4 -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="plant-card">
+            <div class="plant-card-img-wrap">🌱</div>
+            <button class="plant-add-btn"><i class="bi bi-plus"></i></button>
+            <div class="plant-card-body">
+              <div class="plant-card-name">Aloe Vera</div>
+              <div class="plant-card-price">₹ 149</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plant 5 -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="plant-card">
+            <div class="plant-card-img-wrap">🌺</div>
+            <button class="plant-add-btn"><i class="bi bi-plus"></i></button>
+            <div class="plant-card-body">
+              <div class="plant-card-name">Hibiscus</div>
+              <div class="plant-card-price">₹ 299</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plant 6 -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="plant-card">
+            <div class="plant-card-img-wrap">🌳</div>
+            <button class="plant-add-btn"><i class="bi bi-plus"></i></button>
+            <div class="plant-card-body">
+              <div class="plant-card-name">Bonsai Tree</div>
+              <div class="plant-card-price">₹ 899</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plant 7 -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="plant-card">
+            <div class="plant-card-img-wrap">🌻</div>
+            <button class="plant-add-btn"><i class="bi bi-plus"></i></button>
+            <div class="plant-card-body">
+              <div class="plant-card-name">Sunflower</div>
+              <div class="plant-card-price">₹ 99</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plant 8 -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="plant-card">
+            <div class="plant-card-img-wrap">🍃</div>
+            <button class="plant-add-btn"><i class="bi bi-plus"></i></button>
+            <div class="plant-card-body">
+              <div class="plant-card-name">Mint Plant</div>
+              <div class="plant-card-price">₹ 79</div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end row -->
+
+      <div class="text-center mt-5">
+        <a href="#" class="btn-details d-inline-block px-4" style="width:auto;">Browse All Plants</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================
+       WHY PRICKLO
+  ===================== -->
+  <section class="why-section">
+    <div class="container">
+
+      <h2 class="section-title text-center">Why Pricklo?</h2>
+
+      <div class="row g-3 justify-content-center">
+
+        <div class="col-10 col-sm-6 col-md-3">
+          <div class="why-card">
+            <div class="why-icon"><i class="bi bi-shop"></i></div>
+            <div class="why-title">Trusted Nurseries</div>
+            <p class="why-desc">All nurseries are verified and reviewed so you always buy with confidence.</p>
+          </div>
+        </div>
+
+        <div class="col-10 col-sm-6 col-md-3">
+          <div class="why-card">
+            <div class="why-icon"><i class="bi bi-truck"></i></div>
+            <div class="why-title">Fast Delivery</div>
+            <p class="why-desc">Plants delivered fresh to your doorstep with careful packaging and care.</p>
+          </div>
+        </div>
+
+        <div class="col-10 col-sm-6 col-md-3">
+          <div class="why-card">
+            <div class="why-icon"><i class="bi bi-patch-check"></i></div>
+            <div class="why-title">Quality Assured</div>
+            <p class="why-desc">Every plant is checked for health so you receive only the best, every time.</p>
+          </div>
+        </div>
+
+        <div class="col-10 col-sm-6 col-md-3">
+          <div class="why-card">
+            <div class="why-icon"><i class="bi bi-headset"></i></div>
+            <div class="why-title">Expert Support</div>
+            <p class="why-desc">Our plant experts are always ready to help you grow your green space.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================
+       TESTIMONIALS
+  ===================== -->
+  <section class="testimonials-section">
+    <div class="container">
+
+      <h2 class="section-title">What Our Customers Say</h2>
+
+      <div class="row g-4">
+
+        <div class="col-10 col-sm-6 col-lg-4">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">
+              "Found the most beautiful snake plant at Tagore Garden through Pricklo. Delivery was fast and the plant arrived in perfect condition. Highly recommend!"
+            </p>
+            <div class="testimonial-author">— Priya Sharma, Delhi</div>
+          </div>
+        </div>
+
+        <div class="col-10 col-sm-6 col-lg-4">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">
+              "I was looking for succulents for my balcony and Pricklo made it so easy to find a nearby nursery. Great platform, will definitely use again!"
+            </p>
+            <div class="testimonial-author">— Arjun Mehta, Mumbai</div>
+          </div>
+        </div>
+
+        <div class="col-10 col-sm-6 col-lg-4">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★☆</div>
+            <p class="testimonial-text">
+              "The variety of plants available is amazing. Customer support was super helpful when I had questions about plant care. Very impressed with Pricklo."
+            </p>
+            <div class="testimonial-author">— Sneha Kapoor, Bangalore</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================
+       NEWSLETTER
+  ===================== -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="row align-items-center g-4">
+
+        <div class="col-lg-5">
+          <h2>Stay in the Green Loop 🌿</h2>
+          <p>Get plant care tips, new arrivals and nursery updates straight to your inbox.</p>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="newsletter-input-wrap">
+            <input type="email" class="newsletter-input" placeholder="Enter your email address"/>
+            <button class="newsletter-btn">Subscribe</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================
+       FOOTER
+  ===================== -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Brand column -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <img src="assets/logo/brand-logo.png" alt="Pricklo" class="footer-logo"/>
+          <p class="footer-desc">
+            We bring plants closer to people by connecting trusted nurseries to one platform—making it easy to discover, buy, and grow beautiful plants.
+          </p>
+          <div class="footer-social mt-3">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick links -->
+        <div class="col-6 col-sm-3 col-lg-2 offset-lg-1">
+          <div class="footer-heading">Quick Links</div>
+          <ul class="footer-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Nurseries</a></li>
+            <li><a href="#">Plants</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">About Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Categories -->
+        <div class="col-6 col-sm-3 col-lg-2">
+          <div class="footer-heading">Categories</div>
+          <ul class="footer-links">
+            <li><a href="#">Indoor Plants</a></li>
+            <li><a href="#">Outdoor Plants</a></li>
+            <li><a href="#">Succulents</a></li>
+            <li><a href="#">Herbs</a></li>
+            <li><a href="#">Flowering Plants</a></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div class="col-6 col-sm-6 col-lg-3">
+          <div class="footer-heading">Support</div>
+          <ul class="footer-links">
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center">
+        <span>© 2025 Pricklo. All rights reserved. | Developed by Pushkar Protiya</span>
+        <span>Made with 🌵 in India</span>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
