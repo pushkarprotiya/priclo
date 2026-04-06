@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pricklo – Login</title>
+
+   <!-- Main CSS Styling -->
+   <link rel="stylesheet" href="style.css">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet"/>
+
+ 
+</head>
+<body>
+
+  <!-- =====================
+       NAVBAR
+  ===================== -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/logo/brand-logo.png" alt="Pricklo Logo"/>
+      </a>
+
+      <button class="navbar-toggler border-0 shadow-none" type="button"
+              data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto ms-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Nurseries</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+        <div class="navbar-icons d-flex align-items-center mt-2 mt-lg-0">
+          <a href="#"><i class="bi bi-search"></i></a>
+          <a href="#"><i class="bi bi-person"></i></a>
+          <a href="#"><i class="bi bi-cart"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+
+  <!-- =====================
+       LOGIN WRAPPER
+  ===================== -->
+  <div class="login-wrapper">
+
+    <!-- ---- LEFT PANEL ---- -->
+    <div class="login-left">
+
+      <!-- Brand name -->
+      <div class="left-brand">
+        <span class="cactus-dot"></span><img src="assets/logo/brand-logo.png" width="500px">
+      </div>
+      <p class="left-tagline">Your neighbourhood plant marketplace 🌿</p>
+
+      <!-- Plant SVG illustration -->
+      <div class="plant-illustration">
+
+        <!-- Hanging plant (left) -->
+        <svg class="plant-svg" width="90" height="160" viewBox="0 0 90 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- string -->
+          <line x1="45" y1="0" x2="45" y2="40" stroke="#b0a898" stroke-width="1.5" stroke-dasharray="3,3"/>
+          <!-- pot -->
+          <ellipse cx="45" cy="58" rx="26" ry="8" fill="#d9cfc0"/>
+          <path d="M19 58 Q18 90 28 100 L62 100 Q72 90 71 58Z" fill="#d9cfc0"/>
+          <ellipse cx="45" cy="100" rx="17" ry="5" fill="#c4baa9"/>
+          <!-- soil -->
+          <ellipse cx="45" cy="58" rx="22" ry="6.5" fill="#8b7355"/>
+          <!-- trailing vines -->
+          <path d="M30 62 Q10 80 5 110 Q3 130 15 140" stroke="#6ab04c" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M45 62 Q50 85 40 105 Q32 120 38 145" stroke="#4a7c3f" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M58 64 Q75 82 80 108 Q83 128 72 138" stroke="#6ab04c" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <!-- leaf dots -->
+          <circle cx="5" cy="110" r="5" fill="#6ab04c"/>
+          <circle cx="15" cy="140" r="4" fill="#4a7c3f"/>
+          <circle cx="38" cy="105" r="5" fill="#6ab04c"/>
+          <circle cx="38" cy="145" r="4" fill="#4a7c3f"/>
+          <circle cx="80" cy="108" r="5" fill="#6ab04c"/>
+          <circle cx="72" cy="138" r="4" fill="#4a7c3f"/>
+        </svg>
+
+        <!-- Big cactus (center) -->
+        <svg class="plant-svg" width="120" height="180" viewBox="0 0 120 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- pot -->
+          <path d="M32 148 Q30 170 25 175 L95 175 Q90 170 88 148Z" fill="#c47a47"/>
+          <ellipse cx="60" cy="148" rx="28" ry="9" fill="#d98a56"/>
+          <ellipse cx="60" cy="175" rx="35" ry="7" fill="#b5693b"/>
+          <!-- soil -->
+          <ellipse cx="60" cy="148" rx="24" ry="7" fill="#5c3d1e"/>
+          <!-- main trunk -->
+          <rect x="50" y="55" width="20" height="95" rx="10" fill="#5a9e42"/>
+          <!-- left arm -->
+          <rect x="26" y="85" width="14" height="50" rx="7" fill="#5a9e42"/>
+          <rect x="26" y="85" width="38" height="14" rx="7" fill="#5a9e42"/>
+          <!-- right arm -->
+          <rect x="80" y="100" width="14" height="40" rx="7" fill="#5a9e42"/>
+          <rect x="56" y="100" width="38" height="14" rx="7" fill="#5a9e42"/>
+          <!-- spines -->
+          <line x1="60" y1="70" x2="54" y2="62" stroke="#2d5c1e" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="60" y1="70" x2="66" y2="62" stroke="#2d5c1e" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="60" y1="90" x2="54" y2="82" stroke="#2d5c1e" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="60" y1="90" x2="66" y2="82" stroke="#2d5c1e" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="33" y1="100" x2="28" y2="94" stroke="#2d5c1e" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="87" y1="115" x2="93" y2="109" stroke="#2d5c1e" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- top flower -->
+          <circle cx="60" cy="55" r="8" fill="#f4d03f"/>
+          <circle cx="60" cy="55" r="4" fill="#e67e22"/>
+        </svg>
+
+        <!-- Snake plant (right) -->
+        <svg class="plant-svg" width="100" height="155" viewBox="0 0 100 155" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- pot -->
+          <path d="M22 128 Q20 148 15 155 L85 155 Q80 148 78 128Z" fill="#e8dcc8"/>
+          <ellipse cx="50" cy="128" rx="28" ry="9" fill="#f0e8d8"/>
+          <ellipse cx="50" cy="155" rx="35" ry="6" fill="#d9cfc0"/>
+          <!-- soil -->
+          <ellipse cx="50" cy="128" rx="24" ry="7" fill="#7a6040"/>
+          <!-- leaves -->
+          <path d="M50 125 Q38 90 42 50 Q44 30 50 20" stroke="#4a7c3f" stroke-width="12" fill="none" stroke-linecap="round"/>
+          <path d="M50 125 Q62 88 58 48 Q56 28 50 18" stroke="#6ab04c" stroke-width="10" fill="none" stroke-linecap="round"/>
+          <path d="M50 125 Q30 95 32 65 Q33 48 38 35" stroke="#3d6b34" stroke-width="9" fill="none" stroke-linecap="round"/>
+          <path d="M50 125 Q70 95 68 65 Q67 48 62 35" stroke="#5a9e42" stroke-width="9" fill="none" stroke-linecap="round"/>
+          <!-- leaf stripe markings -->
+          <path d="M42 50 Q46 55 50 50" stroke="#2d5c1e" stroke-width="1" fill="none"/>
+          <path d="M44 70 Q47 74 50 70" stroke="#2d5c1e" stroke-width="1" fill="none"/>
+          <path d="M42 90 Q46 94 50 90" stroke="#2d5c1e" stroke-width="1" fill="none"/>
+        </svg>
+
+      </div>
+
+      <!-- Feature pills -->
+      <div class="feature-pills">
+        <div class="feature-pill"><i class="bi bi-shop"></i> Trusted Nurseries</div>
+        <div class="feature-pill"><i class="bi bi-truck"></i> Fast Delivery</div>
+        <div class="feature-pill"><i class="bi bi-patch-check"></i> Quality Plants</div>
+      </div>
+
+    </div>
+
+
+    <!-- ---- RIGHT PANEL: login form ---- -->
+    <div class="login-right">
+
+      <!-- Form header -->
+      <div class="form-header">
+        <h1>Welcome back 👋</h1>
+        <p>Don't have an account? <a href="#">Sign up free</a></p>
+      </div>
+
+      <!-- Email -->
+      <div style="width:100%">
+        <label class="form-label-custom">Email address</label>
+        <div class="input-wrap">
+          <i class="bi bi-envelope"></i>
+          <input type="email" class="form-input" placeholder="you@example.com"/>
+        </div>
+
+        <!-- Password -->
+        <label class="form-label-custom">Password</label>
+        <div class="input-wrap">
+          <i class="bi bi-lock"></i>
+          <input type="password" class="form-input" placeholder="Enter your password" id="pwInput"/>
+          <button class="pw-toggle" onclick="togglePw()" id="pwToggle" type="button">
+            <i class="bi bi-eye" id="pwIcon"></i>
+          </button>
+        </div>
+
+        <!-- Forgot password -->
+        <div class="forgot-row">
+          <a href="#">Forgot password?</a>
+        </div>
+
+        <!-- Login button -->
+        <button class="btn-login" type="button">Login to Pricklo</button>
+
+        <!-- Divider -->
+        <div class="divider"><span>or continue with</span></div>
+
+        <!-- Google login -->
+        <a href="#" class="btn-social">
+          <!-- Google colour icon via SVG -->
+          <svg class="google-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+            <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+            <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+            <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+          </svg>
+          Continue with Google
+        </a>
+
+        <!-- Phone login -->
+        <a href="#" class="btn-social">
+          <i class="bi bi-phone" style="font-size:1rem; color:#4a7c3f;"></i>
+          Continue with Phone
+        </a>
+
+      </div>
+
+      <!-- Sign up nudge -->
+      <p class="signup-nudge">
+        By logging in, you agree to our
+        <a href="#">Terms of Service</a> &amp; <a href="#">Privacy Policy</a>.
+      </p>
+
+    </div><!-- end login-right -->
+
+  </div><!-- end login-wrapper -->
+
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    /* Toggle password visibility */
+    function togglePw() {
+      var input = document.getElementById('pwInput');
+      var icon  = document.getElementById('pwIcon');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.className = 'bi bi-eye-slash';
+      } else {
+        input.type = 'password';
+        icon.className = 'bi bi-eye';
+      }
+    }
+  </script>
+
+</body>
+</html>
